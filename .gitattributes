@@ -1,0 +1,46 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Source code
+*.tsx text eol=lf
+*.ts text eol=lf
+*.js text eol=lf
+*.jsx text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+
+# Shell scripts
+*.sh text eol=lf
+bash* text eol=lf
+
+# Makefiles
+Makefile text eol=lf
+*.mk text eol=lf
+
+# Windows specific
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+
+# Database files
+*.db binary
+*.sqlite binary
+
+# Lock files
+package-lock.json binary
+bun.lockb binary
+yarn.lock binary
+pnpm-lock.yaml binary
+
+# Build outputs
+.next/ linguist-generated=true
+node_modules/ linguist-generated=true
+dist/ linguist-generated=true
+build/ linguist-generated=true
